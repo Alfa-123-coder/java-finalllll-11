@@ -1,16 +1,16 @@
 public class Area {
 
-    // Area of circle
+    
     public double area(double r){
         return Math.PI * r * r;
     }
 
-    // Area of rectangle
+    
     public double area(double l, double w){
         return l * w;
     }
 
-    // Area of square
+
     public int area(int l){
         return l * l;
     }
